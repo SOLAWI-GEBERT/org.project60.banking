@@ -90,7 +90,7 @@
   <span><div class="icon add-icon ui-icon-add ui-icon-circle-plus"></div>{ts domain='org.project60.banking'}Add{/ts}</span>
 </a>
 
-<div id="banking_account_form" hidden="1">
+<div id="banking_account_form" style="display:none">
   <h3>{ts domain='org.project60.banking'}Edit Bank Account{/ts}</h3>
   <div class="crm-section">
     <div class="label">{$form.reference_type.label}</div>

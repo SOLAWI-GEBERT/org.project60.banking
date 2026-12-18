@@ -67,7 +67,7 @@
 
   {if $btxstatus.label != 'Processed' AND $btxstatus.label != 'Ignored'}
     <br/>
-    <div id="generating_suggestions" align="center" hidden="1">
+    <div id="generating_suggestions" align="center" style="display:none">
       <br/><br/>
       <img name="busy" src="{$config->resourceBase}i/loading.gif"/>
       <font size="+1">{ts domain='org.project60.banking'}Generating suggestions...{/ts}</font>
